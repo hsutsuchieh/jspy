@@ -1,0 +1,67 @@
+hr{
+    margin: 20px 0;
+}
+.box1_img img{
+    width: 100%;
+}
+.box1_txt{
+    display: flex;
+    margin: 20px 0;
+}
+.box1_txt p{
+    width: 50%;
+    margin-right: 20px;
+}
+.box1_txt img{
+    width: 50%;
+}
+
+.box{
+    display: flex;
+    flex-wrap: wrap;
+}
+.boxb{
+    background-color: aliceblue;
+    width: 46%;
+    margin: 2%;
+}
+.boxb div{
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    overflow: hidden;
+    margin-top: 30px;
+    border-radius: 200px;
+}
+.boxb img{
+    width: 200%;
+    position: relative;
+    /* top: -30px;
+    left: -90px; */
+    /*自行調整位置*/
+}
+.boxb:nth-of-type(1) img{
+    position: relative;
+    /* top: -30px;
+    left: -90px; */
+}
+.boxb:nth-of-type(2) img{
+    position: relative;
+    /* top: -30px;
+    left: -90px; */
+}
+.boxb:nth-of-type(3) img{
+    position: relative;
+    /* top: -30px;
+    left: -90px; */
+
+}
+.boxb:nth-of-type(4) img{
+    position: relative;
+    /* top: -30px;
+    left: -90px; */
+}
+.boxb p{
+    margin: 20px 0;
+    text-align:center;
+}

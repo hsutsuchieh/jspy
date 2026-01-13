@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <style>
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">處二忠 徐子傑</a></h1>
+        <nav>
+            <ul>
+                <li><a href="about.html">關於我</a></li>
+                <li><a href="hobit.html">我的興趣</a></li>
+                <li><a href="skill.html">我的專長</a></li>
+                <li><a href="album.html">我的相簿</a></li>
+                <li><a href="contact.html">聯絡我</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="box1">
+        <aside>
+            <div id="photo">
+                <img src="image/彭德.jpeg" alt="">
+            </div>
+            <p><b>姓名：</b>彭德</p>
+            <p><b>星座：</b></p>
+            <p><b>生日：</b></p>
+            <p id="a_text"><b>簡介：</b>間諜家家酒安尼亞一家的狗子</p>
+        </aside>
+        <main>
+                <section class="form-header">
+                    <h2>聯絡我們</h2>
+                </section>
+            
+                <section class="form-content">
+                    <form action="#" method="post">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><span class="required">*</span>姓名</label>
+                                <div class="radio-group">
+                                    <input type="radio" id="mr" name="title" value="mr" checked>
+                                    <label for="mr">先生</label>
+                                    <input type="radio" id="ms" name="title" value="ms">
+                                    <label for="ms">小姐</label>
+                                </div>
+                                <input type="text" name="name" class="input-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label><span class="required">*</span>電子信箱</label>
+                                <input type="email" name="email" class="input-control" required>
+                            </div>
+                        </div>
+            
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>聯絡電話</label>
+                                <input type="tel" name="tel" class="input-control" placeholder="範例:041122333">
+                                <span class="example-text">範例:041122333</span>
+                            </div>
+                            <div class="form-group">
+                                <label><span class="required">*</span>行動電話</label>
+                                <input type="tel" name="mobile" class="input-control" placeholder="範例:0911222333" required>
+                                <span class="example-text">範例:0911222333</span>
+                            </div>
+                        </div>
+            
+                        <div class="form-row full-width">
+                            <div class="form-group">
+                                <label><span class="required">*</span>需求說明</label>
+                                <textarea name="requirement" class="input-control textarea-control" rows="8" required></textarea>
+                            </div>
+                        </div>
+            
+                        <section class="form-footer">
+                            <div class="submit-wrapper">
+                                <button type="submit" class="submit-btn">
+                                    <span class="dot">●</span> 確認送出
+                                </button>
+                            </div>
+                        </section>
+                    </form>
+                </section>
+
+        </main>
+    </div>
+    
+    <footer>
+        <p>Copyright © 永和金泰亨 All Rights Reserved. Designed By 徐子傑</p>
+    </footer>
+    
+</body>
+</html>

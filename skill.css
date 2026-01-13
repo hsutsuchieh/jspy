@@ -1,0 +1,149 @@
+/* 整體容器樣式 */
+.anya-profile {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* 標題與簡介 */
+.intro-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.section-title {
+    color: #795cfc;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* 技能卡片佈局 (Flexbox) */
+.skill-card {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 50px 10%;
+    gap: 40px;
+}
+
+.skill-card.reverse {
+    flex-direction: row-reverse;
+
+}
+
+.content {
+    flex: 1;
+    min-width: 300px;
+}
+
+.visual {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.visual img {
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(255, 105, 180, 0.15);
+}
+
+.skill-name {
+    color: #e91e63;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.skill-name.center {
+    text-align: center;
+}
+
+/* 清單與引言 */
+.ability-list {
+    list-style: none;
+    padding: 0;
+}
+
+.ability-list li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.ability-list li::before {
+    content: "💖";
+    position: absolute;
+    left: 0;
+}
+
+.quote {
+    border-left: 5px solid #ff69b4;
+    padding: 10px 20px;
+    margin: 20px 0;
+    font-style: italic;
+    background: #fff0f5;
+    border-radius: 0 10px 10px 0;
+}
+
+/* 網格系統 (Grid) */
+.grid-section {
+    padding: 60px 10%;
+}
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.grid-item {
+    padding: 25px;
+    border: 2px dashed #ffc0cb;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.grid-item:hover {
+    transform: translateY(-5px);
+    background-color: #fff9fa;
+}
+
+/* 底部行動呼籲 */
+.cta-section {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+    color: white;
+    text-align: center;
+}
+
+.stella-btn {
+    padding: 15px 40px;
+    background: white;
+    border: none;
+    border-radius: 50px;
+    color: #ff69b4;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.stella-btn:hover {
+    background: #ff69b4;
+    color: white;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* 手機端優化 */
+@media (max-width: 768px) {
+    .section-title { font-size: 2rem; }
+    .skill-card { padding: 30px 20px; }
+}

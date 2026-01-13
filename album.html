@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="album.css">
+
+    <style>
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">處二忠 徐子傑</a></h1>
+        <nav>
+            <ul>
+                <li><a href="about.html">關於我</a></li>
+                <li><a href="hobit.html">我的興趣</a></li>
+                <li><a href="skill.html">我的專長</a></li>
+                <li><a href="album.html">我的相簿</a></li>
+                <li><a href="contact.html">聯絡我</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="box1">
+        <aside>
+            <div id="photo">
+                <img src="image/彭德.jpeg" alt="">
+            </div>
+            <p><b>姓名：</b>彭德</p>
+            <p><b>星座：</b></p>
+            <p><b>生日：</b></p>
+            <p id="a_text"><b>簡介：</b>間諜家家酒安尼亞一家的狗子</p>
+        </aside>
+        <main>
+            <section class="gallery-header">
+                <h2>我的相簿</h2>
+                <p>探索間諜家家酒。</p>
+            </section>
+        
+            <section class="image-gallery">
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="image/1234.jpg" alt="佛節一家" data-full="image/1234.jpg">
+                        <div class="caption">佛節一家</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/600x400/33FF57/FFFFFF?text=Image+2" alt="描述文字 2" data-full="https://via.placeholder.com/1200x800/33FF57/FFFFFF?text=Image+2+-+Full">
+                        <div class="caption">XXXX</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/600x400/3357FF/FFFFFF?text=Image+3" alt="描述文字 3" data-full="https://via.placeholder.com/1200x800/3357FF/FFFFFF?text=Image+3+-+Full">
+                        <div class="caption">XXXX</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/600x400/FFFF33/333333?text=Image+4" alt="描述文字 4" data-full="https://via.placeholder.com/1200x800/FFFF33/333333?text=Image+4+-+Full">
+                        <div class="caption">XXXX</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/600x400/FF33FF/FFFFFF?text=Image+5" alt="描述文字 5" data-full="https://via.placeholder.com/1200x800/FF33FF/FFFFFF?text=Image+5+-+Full">
+                        <div class="caption">XXXX</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/600x400/33FFFF/FFFFFF?text=Image+6" alt="描述文字 6" data-full="https://via.placeholder.com/1200x800/33FFFF/FFFFFF?text=Image+6+-+Full">
+                        <div class="caption">XXXX</div>
+                    </div>
+                    </div>
+            </section>
+        
+            <div id="lightbox" class="lightbox">
+                <span class="close-btn">&times;</span>
+                <img class="lightbox-content" id="lightbox-img" src="" alt="">
+                <div id="lightbox-caption" class="lightbox-caption"></div>
+            </div>
+        </main>
+        
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const galleryItems = document.querySelectorAll('.gallery-item img');
+                const lightbox = document.getElementById('lightbox');
+                const lightboxImg = document.getElementById('lightbox-img');
+                const lightboxCaption = document.getElementById('lightbox-caption');
+                const closeBtn = document.querySelector('.close-btn');
+        
+                galleryItems.forEach(item => {
+                    item.addEventListener('click', () => {
+                        lightbox.style.display = 'flex';
+                        lightboxImg.src = item.dataset.full; // 使用 data-full 屬性獲取大圖連結
+                        lightboxCaption.innerHTML = item.alt;
+                    });
+                });
+        
+                closeBtn.addEventListener('click', () => {
+                    lightbox.style.display = 'none';
+                });
+        
+                // 點擊燈箱外部區域也關閉
+                lightbox.addEventListener('click', (e) => {
+                    if (e.target === lightbox) {
+                        lightbox.style.display = 'none';
+                    }
+                });
+        
+                // 鍵盤 ESC 關閉燈箱
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && lightbox.style.display === 'flex') {
+                        lightbox.style.display = 'none';
+                    }
+                });
+            });
+        </script>
+    </div>
+    
+    <footer>
+        <p>Copyright © 永和金泰亨 All Rights Reserved. Designed By 徐子傑</p>
+    </footer>
+    
+</body>
+</html>
