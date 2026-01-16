@@ -207,3 +207,91 @@ footer{
     align-items: center;
     margin-bottom: 30px;
 }
+
+/* RWD 響應式設計優化 */
+@media (max-width: 1024px) {
+    header, #box1, footer {
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        padding: 20px;
+        border-radius: 30px;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    nav ul li {
+        margin: 5px 15px;
+    }
+    
+    #box1 {
+        flex-direction: column;
+        width: 95%;
+    }
+    
+    aside {
+        width: 100%;
+        height: auto;
+        margin: 20px 0;
+        padding-bottom: 20px;
+    }
+    
+    main {
+        width: 100%;
+        margin: 20px 0;
+        box-sizing: border-box;
+    }
+    
+    .b1 {
+        flex-direction: column !important;
+        text-align: center;
+    }
+    
+    .b1 img {
+        width: 80%;
+        margin: 0 0 20px 0 !important;
+        clip-path: none !important;
+        border-radius: 20px;
+    }
+    
+    .newsDiv {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .newsImg {
+        margin-bottom: 15px;
+    }
+    
+    .newsTxt {
+        margin-left: 0;
+    }
+    
+    .newsTxt button {
+        margin: 10px auto 0;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    nav ul li a {
+        font-size: 1.1rem;
+    }
+    
+    footer {
+        height: auto;
+        padding: 15px;
+        text-align: center;
+    }
+}

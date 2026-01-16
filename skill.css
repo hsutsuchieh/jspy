@@ -145,5 +145,14 @@
 /* 手機端優化 */
 @media (max-width: 768px) {
     .section-title { font-size: 2rem; }
-    .skill-card { padding: 30px 20px; }
+    .skill-card { 
+        padding: 30px 20px;
+        flex-direction: column !important;
+    }
+    .content, .visual {
+        min-width: 100%;
+    }
+    .visual img {
+        margin-top: 20px;
+    }
 }
